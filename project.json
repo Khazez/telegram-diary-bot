@@ -1,0 +1,6 @@
+{
+  "name": "telegram-diary-bot",
+  "description": "Telegram-ежедневник: расходы, дела, тренировки. Отдельный проект, не связан с 3-jyz.",
+  "private": true,
+  "version": "0.1.0"
+}
